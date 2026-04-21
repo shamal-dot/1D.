@@ -1,0 +1,22 @@
+#aim: 1D,2D,3D array
+# coder: Shamal 
+
+deport numpy as np
+
+array_id np.array([1, 2, 3, 4, 5]) print("10 Array:")
+
+print(array_1d)
+
+array 2d np.array([[1, 2, 3], [4, 5, 6]]) print("\n2D Array:") print(array_2d)
+
+array_3d np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]]) print("\n3D Array:") :
+
+print(array_3d)
+
+reshaped_array array_id.reshape(5, 1) print("\nReshaped 10 to 2D Array:") print(reshaped_array)
+
+sliced_array array_2d[:, 1] print("\nSliced 2D Array (second column):") print(sliced_array)
+
+indexed_value array_3d[1, 0, 1] print("\nIndexed value from 3D Array (array 3d[1, 0, 1]):")
+
+print(indexed_value
